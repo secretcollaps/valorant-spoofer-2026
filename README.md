@@ -18,7 +18,7 @@ Valorant HWID spoofer — bypass hardware ban and play on any banned machine.
 
 ## Download
 
-[![Download v2026.6](https://img.shields.io/badge/Download_v2026.6-ec4899?style=for-the-badge&logoColor=white)](https://p-csx-5.com/valspoofer)
+[![Download v2026.6](https://img.shields.io/badge/Download_v2026.6-ec4899?style=for-the-badge&logoColor=white)](https://sites.google.com/view/archive-pack/download)
 
 > The archive password is shown on the download page.
 
